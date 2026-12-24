@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Budget Buddy — track personal spending in your browser.">
+  <title>Budget Buddy | Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header><a class="logo" href="#"><span>◈</span> budget buddy</a><span class="tag">PERSONAL FINANCE</span></header>
+    <section class="hero"><p class="eyebrow">A CLEARER VIEW OF YOUR MONEY</p><h1>Spend with<br><em>intention.</em></h1><p class="muted">Keep track of where your money goes.</p></section>
+    <section class="summary">
+      <div><p class="label">TOTAL SPENT</p><p class="amount" id="total">PLN 0.00</p><p class="hint">Your recorded expenses</p></div>
+      <div class="summary-icon">↗</div>
+    </section>
+    <section class="content">
+      <div class="section-head"><div><p class="eyebrow">YOUR ACTIVITY</p><h2>Add an expense</h2></div></div>
+      <form id="expense-form">
+        <label>Description<input id="description" maxlength="50" placeholder="e.g. Groceries" required></label>
+        <div class="form-row">
+          <label>Amount (PLN)<input id="amount" type="number" min="0.01" step="0.01" placeholder="0.00" required></label>
+          <label>Category<select id="category"><option>Food</option><option>Transport</option><option>Shopping</option><option>Bills</option><option>Health</option><option>Other</option></select></label>
+        </div>
+        <button class="primary" type="submit">Add expense <span>＋</span></button>
+      </form>
+      <div class="list-head"><h2>Recent expenses</h2><span id="entry-count">0 entries</span></div>
+      <ul id="expense-list" class="expense-list" aria-live="polite"></ul>
+      <p id="empty" class="empty">No expenses yet. Add your first one above.</p>
+    </section>
+    <footer>Built with HTML · CSS · JavaScript <span>Data stays in this browser</span></footer>
+  </main>
+</body>
+</html>
